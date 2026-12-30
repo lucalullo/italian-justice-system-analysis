@@ -94,7 +94,7 @@ italian-justice-system-analysis/
 ## Documentation
 
 - [Project infographic](project-infographic.png) - visual overview, results and interpretation.
-- [Original notebook](italian-justice-system-workload-2003-2024.ipynb) - archived implementation and saved outputs. Cell references in this README and infographic use one-based notebook positions, including Markdown cells. The Kaggle link may show a newer revision unless a specific version is linked.
+- [Original notebook](italian-justice-system-workload-2003-2024.ipynb) - archived implementation and saved outputs. Cell references in this README and infographic use one-based notebook positions, including Markdown cells. The Kaggle link opens the source dataset.
 
 ## Limitations
 
